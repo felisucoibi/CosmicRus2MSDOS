@@ -1,9 +1,28 @@
 /* COSMIC RUSH 2 8086 - MS-DOS VGA Shooter
- * Using direct keyboard port reading for real-time input
- * VGA Mode 13h (320x200, 256 colors)
- * Compatible: 8086+ / VGA / 512KB RAM
  *
- * Compile: wcl -bcl=dos -l=dos -i=<watcom>/h -fe=SHMUP.EXE SHMUP.C
+ * Copyright (C) 2025 felisuco.com
+ *
+ * Este programa es software libre. Se permite su redistribución y/o
+ * modificación bajo los términos de la Licencia Pública General de GNU
+ * (GNU GPL), versión 3, publicada por la Free Software Foundation, o
+ * cualquier versión posterior que la sustituya.
+ *
+ * Este programa se distribuye con la intención de que resulte útil,
+ * pero SIN NINGÚN TIPO DE GARANTÍA, ni explícita ni implícita, incluida
+ * entre otras la de COMERCIABILIDAD o ADECUACIÓN A UN FIN CONCRETO.
+ * Consulta la Licencia Pública General de GNU para más detalles.
+ *
+ * Junto con este programa deberías haber recibido una copia de la
+ * Licencia Pública General de GNU. Si no ha sido así, puedes verla en:
+ * <https://www.gnu.org/licenses/>.
+ *
+ * Descripción:
+ *   Using direct keyboard port reading for real-time input
+ *   VGA Mode 13h (320x200, 256 colors)
+ *   Compatible: 8086+ / VGA / 512KB RAM
+ *
+ * Compile:
+ *   wcl -bcl=dos -l=dos -i=<watcom>/h -fe=SHMUP.EXE SHMUP.C
  */
 
 #include <stdio.h>
